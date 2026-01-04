@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Receitas Fáceis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1 class="logo" onclick="voltarHome()">Receitas Fáceis</h1>
+  </header>
+
+  <main id="home">
+    <h2>Escolha o tipo de filtro</h2>
+
+    <div class="filter-buttons">
+      <button class="filter-btn" onclick="abrirCategoria()">Categoria</button>
+      <button class="filter-btn" onclick="abrirTempo()">Tempo</button>
+      <button class="filter-btn" onclick="abrirDificuldade()">Dificuldade</button>
+    </div>
+  </main>
+
+  <!-- Aba Categoria -->
+  <section id="categoria" class="aba">
+    <button class="voltar" onclick="voltarHome()">← Voltar</button>
+    <h2>Receitas por Categoria</h2>
+
+    <ul class="lista">
+      <li onclick="mostrarReceita('Omelete Fit')">Fitness</li>
+      <li onclick="mostrarReceita('Lasanha Caseira')">Massas</li>
+      <li onclick="mostrarReceita('Bolo de Cenoura')">Sobremesas</li>
+      <li onclick="mostrarReceita('Arroz à Grega')">Pratos Rápidos</li>
+    </ul>
+  </section>
+
+  <!-- Aba Tempo -->
+  <section id="tempo" class="aba">
+    <button class="voltar" onclick="voltarHome()">← Voltar</button>
+    <h2>Receitas por Tempo</h2>
+
+    <ul class="lista">
+      <li onclick="mostrarReceita('Omelete Fit')">Até 10 minutos</li>
+      <li onclick="mostrarReceita('Arroz à Grega')">Até 20 minutos</li>
+      <li onclick="mostrarReceita('Bolo de Cenoura')">Até 40 minutos</li>
+      <li onclick="mostrarReceita('Lasanha Caseira')">Mais de 1 hora</li>
+    </ul>
+  </section>
+
+  <!-- Aba Dificuldade -->
+  <section id="dificuldade" class="aba">
+    <button class="voltar" onclick="voltarHome()">← Voltar</button>
+    <h2>Receitas por Dificuldade</h2>
+
+    <ul class="lista">
+      <li onclick="mostrarReceita('Omelete Fit')">Fácil</li>
+      <li onclick="mostrarReceita('Arroz à Grega')">Médio</li>
+      <li onclick="mostrarReceita('Lasanha Caseira')">Difícil</li>
+    </ul>
+  </section>
+
+  <!-- Receita Expandida -->
+  <section id="receita" class="aba">
+    <button class="voltar" onclick="voltarHome()">← Voltar</button>
+    <h2 id="tituloReceita"></h2>
+    <p id="descricaoReceita"></p>
+    <h3>Ingredientes</h3>
+    <ul id="ingredientesLista"></ul>
+    <h3>Modo de Preparo</h3>
+    <ol id="preparoLista"></ol>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
